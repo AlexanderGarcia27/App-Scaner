@@ -21,10 +21,27 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.alexandegarcia27universidad.AppScaner"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f01e44fc-0cb0-439e-82ca-2dc8a991b8e0"
+      }
+    },
+    "plugins": [
+      [
+        "react-native-scanbot-barcode-scanner-sdk",
+        {
+          "iOSCameraUsageDescription": "Barcode Camera permissions",
+          "androidCameraPermission": true,
+          "androidCameraFeature": true,
+          "mavenURLs": true
+        }
+      ]
+    ]
   }
 }
